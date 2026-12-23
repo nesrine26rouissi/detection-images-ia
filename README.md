@@ -1,8 +1,5 @@
 # Détection d'images générées par IA : généralisation et robustesse
 
-Mini-projet Deep Learning Avancé (E5e-S09), ESEO 2026-2027.
-Groupe : Ghada AZOUZ, Nesrine ROUISSI. Domaine : Vision.
-
 **Question.** Un détecteur « image réelle / générée par IA » entraîné sur un générateur
 fonctionne-t-il sur des générateurs jamais vus, et après compression JPEG ?
 
