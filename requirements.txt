@@ -1,0 +1,9 @@
+# Données et outils de base
+-r requirements-data.txt
+scikit-learn>=1.3
+# Modèles (DINOv2, CLIP, ResNet). Sur Windows sans GPU : version CPU de torch par défaut.
+torch>=2.2
+torchvision>=0.17
+transformers>=4.40
+# Démonstration
+gradio>=4.0
